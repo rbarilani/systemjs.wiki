@@ -1,6 +1,3 @@
-SystemJS
-========
-
 [![Build Status][travis-image]][travis-url]
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/systemjs/systemjs?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 [![Sponsor](https://cdn.canopytax.com/images/canopy-sponsorship.svg)](https://canopytax.github.io/post/systemjs-sponsorship/?utm_source=systemjs)
@@ -20,3 +17,6 @@ Built with the [ES Module Loader project](https://github.com/ModuleLoader/es-mod
 Supports IE9+ provided a promises polyfill is available in the environment.
 
 For discussion, join the [Gitter Room](https://gitter.im/systemjs/systemjs).
+
+[travis-url]: https://travis-ci.org/systemjs/systemjs
+[travis-image]: https://travis-ci.org/systemjs/systemjs.svg?branch=master
