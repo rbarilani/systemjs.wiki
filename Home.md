@@ -2,7 +2,7 @@
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/systemjs/systemjs?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 [![Sponsor](https://cdn.canopytax.com/images/canopy-sponsorship.svg)](https://canopytax.github.io/post/systemjs-sponsorship/?utm_source=systemjs)
 
-Configurable module loader enabling dynamic ES module workflows in browsers and NodeJS.
+**SystemJS** is Configurable module loader enabling dynamic ES module workflows in browsers and NodeJS.
 
 _[SystemJS 0.21 release notes](https://github.com/systemjs/systemjs/releases/tag/0.21.0)_
 
