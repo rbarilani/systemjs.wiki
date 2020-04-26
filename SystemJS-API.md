@@ -1,9 +1,9 @@
-For setting SystemJS configuration see the [Configuration API](2.-config-api.md) page.
+For setting SystemJS configuration see the [Configuration API](4.-Configuration-API) page.
 
 #### SystemJS.config
 Type: `Function`
 
-SystemJS configuration helper function. See the [Configuration API](2.-config-api.md).
+SystemJS configuration helper function. See the [Configuration API](4.-Configuration-API).
 
 #### SystemJS.constructor
 Type: `Function`
